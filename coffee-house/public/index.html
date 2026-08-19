@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>EcoMove</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="modal-login" class="modal">
+  <div class="modal-content">
+
+    <!-- BOTÃO X -->
+    <span class="fechar" onclick="fecharModal()">✖</span>
+
+    <h2>Login</h2>
+
+    <input id="loginNome" type="text" placeholder="Digite seu nome" required>
+    <input id="loginSenha" type="password" placeholder="Digite sua senha" required>
+
+    <button onclick="fazerLogin()">Entrar</button>
+
+    <p id="erroLogin"></p>
+  </div>
+</div>
+  <!-- SIDEBAR -->
+ 
+  <aside class="sidebar">
+    <img class="logocafe" src="/coffee-house/public/icons/user-icon.svg" >
+    <h2 id="usuario-logado">EcoMove</h2>
+    
+    <div class="metricas">
+
+  <div class="metrica">
+    <h1>5</h1>
+    <span>Qtd. Atividades</span>
+  </div>
+
+  <div class="metrica">
+    <h1>1.62</h1>
+    <span>Qtd. CO2 (kg)</span>
+  </div>
+
+</div>
+
+<div class="linha-metricas"></div>
+<div class="atividade">
+  <img src="icons/progresso.svg" alt="Atividade">
+  <span>Atividade</span>
+</div>
+
+<div class="linha-atividade"></div>
+
+
+<div id="lista-pedidos"></div>
+<footer class="footer">
+  <div class="footer-content">
+    <span class="logo">EcoMove</span>
+    
+
+    <div class="redes">
+
+  <div class="rede">
+    <img src="/coffee-house/public/icons/instagram.svg" alt="Instagram">
+    <span>Instagram</span>
+  </div>
+
+  <div class="rede">
+    <img src="/coffee-house/public/icons/twitter.svg" alt="Twitter">
+    <span>Twitter</span>
+  </div>
+
+  <div class="rede">
+    <img src="/coffee-house/public/icons/tiktok.svg" alt="TikTok">
+    <span>TikTok</span>
+  </div>
+
+</div>
+    <span class="copy">Copyright-2024</span>
+  </div>
+</footer>
+  </aside>
+
+  <!-- CONTEÚDO -->
+  <main class="content">
+
+    <!-- MENU -->
+    <nav class="menu">
+      <button onclick="trocarCategoria('cafe')">Bicicleta</button>
+      <button onclick="trocarCategoria('lanches')">Caminhada</button>
+      <button onclick="trocarCategoria('sobremesas')">Transporte público</button>
+    </nav>
+
+    <!-- PRODUTOS -->
+    <section id="produtos"></section>
+
+    <!-- PAGINAÇÃO -->
+    <div class="paginacao">
+      <button onclick="paginaAnterior()">⬅ Anterior</button>
+      <button onclick="irParaPagina(1)"class="ativo">1</button>
+      <button onclick="irParaPagina(2)">2</button>
+      <button onclick="irParaPagina(3)">3</button>
+      <button onclick="proximaPagina()">Próximo ➡</button>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
