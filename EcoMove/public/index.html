@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <title>EcoMove</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- MODAL LOGIN -->
+  <div id="modal-login" class="modal">
+
+    <div class="modal-content">
+
+      <!-- BOTÃO X -->
+      <span class="fechar" onclick="fecharModal()">✖</span>
+
+      <h2>Login</h2>
+
+      <div class="linha-login"></div>
+
+      <label for="loginNome">Email</label>
+      <input id="loginNome" type="text" required>
+
+      <label for="loginSenha">Senha</label>
+      <input id="loginSenha" type="password" required>
+
+      <div class="botoes-login">
+        <button class="btn-login" onclick="fazerLogin()">Login</button>
+        <button class="btn-cancelar" onclick="fecharModal()">Cancelar</button>
+      </div>
+
+      <p id="erroLogin"></p>
+
+    </div>
+
+  </div>
+
+
+  <!-- SIDEBAR -->
+
+  <aside class="sidebar">
+
+    <img class="logocafe" src="/coffee-house/public/icons/user-icon.svg">
+
+    <h2 id="usuario-logado">EcoMove</h2>
+
+
+    <!-- MÉTRICAS -->
+
+    <div class="metricas">
+
+      <div class="metrica">
+        <h1>5</h1>
+        <span>Qtd. Atividades</span>
+      </div>
+
+      <div class="metrica">
+        <h1>1.62</h1>
+        <span>Qtd. CO2 (kg)</span>
+      </div>
+
+    </div>
+
+
+    <!-- LINHA DAS MÉTRICAS -->
+
+    <div class="linha-metricas"></div>
+
+
+    <!-- ATIVIDADE -->
+
+    <div class="atividade">
+
+      <img src="icons/progresso.svg" alt="Atividade">
+
+      <span>Atividade</span>
+
+    </div>
+
+
+    <!-- LINHA ABAIXO DA ATIVIDADE -->
+
+    <div class="linha-atividade"></div>
+
+
+    <div id="lista-pedidos"></div>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+      <div class="footer-content">
+
+        <span class="logo">EcoMove</span>
+
+
+        <!-- REDES SOCIAIS -->
+
+        <div class="redes">
+
+          <div class="rede">
+            <img src="/coffee-house/public/icons/instagram.svg" alt="Instagram">
+            <span>Instagram</span>
+          </div>
+
+          <div class="rede">
+            <img src="/coffee-house/public/icons/twitter.svg" alt="Twitter">
+            <span>Twitter</span>
+          </div>
+
+          <div class="rede">
+            <img src="/coffee-house/public/icons/tiktok.svg" alt="TikTok">
+            <span>TikTok</span>
+          </div>
+
+        </div>
+
+
+        <span class="copy">Copyright-2024</span>
+
+      </div>
+
+    </footer>
+
+  </aside>
+
+
+  <!-- CONTEÚDO PRINCIPAL -->
+
+  <main class="content">
+
+
+    <!-- MENU -->
+
+    <nav class="menu">
+
+      <button onclick="trocarCategoria('cafe')">
+        Bicicleta
+      </button>
+
+      <button onclick="trocarCategoria('lanches')">
+        Caminhada
+      </button>
+
+      <button onclick="trocarCategoria('sobremesas')">
+        Transporte público
+      </button>
+
+    </nav>
+
+
+    <!-- PRODUTOS -->
+
+    <section id="produtos"></section>
+
+
+    <!-- PAGINAÇÃO -->
+
+    <div class="paginacao">
+
+      <button onclick="paginaAnterior()">
+       Anterior
+      </button>
+
+      <button onclick="irParaPagina(1)" class="ativo">
+        1
+      </button>
+
+      <button onclick="irParaPagina(2)">
+        2
+      </button>
+
+      <button onclick="irParaPagina(3)">
+        3
+      </button>
+
+      <button onclick="proximaPagina()">
+       Próximo
+      </button>
+
+    </div>
+
+  </main>
+
+
+  <!-- JAVASCRIPT -->
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
